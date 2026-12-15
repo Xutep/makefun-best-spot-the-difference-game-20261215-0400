@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Lanterns — Spot the Difference</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-mark" aria-hidden="true"></span>
+      <div id="brand-text">
+        <strong>Twin Lanterns</strong>
+        <small>spot the difference</small>
+      </div>
+    </div>
+    <div id="level-chip">
+      <span id="level-name">Lantern Festival Street</span>
+      <span id="level-tag">Level 1 of 6</span>
+    </div>
+    <div id="counter" title="Differences found">
+      <div id="pips" aria-hidden="true"></div>
+      <span id="counter-text">5 remaining</span>
+    </div>
+    <div id="timer-wrap" title="Time left">
+      <span id="timer-text">2:00</span>
+      <div id="timer-track"><div id="timer-fill"></div></div>
+    </div>
+    <div id="score-wrap" title="Score">
+      <small>score</small>
+      <span id="score-text">0</span>
+    </div>
+    <nav id="tools">
+      <button id="btn-hint" type="button" title="Hint (H) — costs 150 points">Hint <span id="hint-count">3</span></button>
+      <button id="btn-lens" type="button" title="Magnifier (Z)">Lens</button>
+      <button id="btn-pause" type="button" title="Pause (P)">Pause</button>
+      <button id="btn-sound" type="button" title="Sound (M)">Sound on</button>
+      <button id="btn-menu" type="button" title="Level menu (Esc)">Levels</button>
+    </nav>
+  </header>
+
+  <main id="panels">
+    <figure class="panel" id="panel-left">
+      <canvas id="canvas-left" width="1224" height="784"></canvas>
+      <figcaption>original</figcaption>
+    </figure>
+    <figure class="panel" id="panel-right">
+      <canvas id="canvas-right" width="1224" height="784"></canvas>
+      <figcaption>spot the differences</figcaption>
+    </figure>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <footer id="footer">
+    <span id="streak-text">Click a difference in either picture.</span>
+    <span id="keys-help">Mouse: click &nbsp;·&nbsp; Arrows + Enter: keyboard cursor &nbsp;·&nbsp; H hint &nbsp;·&nbsp; Z lens &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M sound</span>
+  </footer>
+
+  <section id="overlay" hidden>
+    <div id="overlay-card"></div>
+  </section>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
